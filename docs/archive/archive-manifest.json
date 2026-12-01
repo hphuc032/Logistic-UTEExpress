@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-01",
+  "excludes": [
+    "docs/archive/archive-manifest.json (self reference)"
+  ],
+  "scope": "New archival material and index; accepted historical documentation retains its own manifests",
+  "files": [
+    {
+      "path": "docs/archive/demo-assets/candle-lavender.jpg",
+      "bytes": 1471729,
+      "sha256": "43dd0c36af11711fcfd46a17f2508b667e2c3601f5ef1dc3d4a57a6e9caadb4b"
+    },
+    {
+      "path": "docs/archive/demo-assets/candle-lemongrass.jpg",
+      "bytes": 1276694,
+      "sha256": "273ee1a940d6e0a9a9c57513aca1fb476417ab903d8be3579297d394bb75ed1d"
+    },
+    {
+      "path": "docs/archive/demo-assets/candle-vanilla.jpg",
+      "bytes": 1159139,
+      "sha256": "99e304193914b8cb8cb0b8d0c50b84b7ed31f862f20774d13a31644e8a9c4620"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-creative.png",
+      "bytes": 1454928,
+      "sha256": "e3acc75fba523b601d801c7bb726f48168e72cf06bbccf7bab63d91af133f208"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-study.png",
+      "bytes": 1478981,
+      "sha256": "1766ec69a1447da15b631951cb0ffb82cd8268cf766e889a4b5cc33d2d404a80"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-work.png",
+      "bytes": 1642605,
+      "sha256": "677216430d587e2dc7fa0d9bae3a379a27294d35b156cc7e13bdfd7820eb4a7f"
+    },
+    {
+      "path": "docs/archive/demo-assets/overshirt.png",
+      "bytes": 1961089,
+      "sha256": "3c7205d19ad05fc98c571421c696ddecd64a30abd4532af471dfc31b488e1249"
+    },
+    {
+      "path": "docs/archive/demo-assets/shirt.png",
+      "bytes": 1383103,
+      "sha256": "7473713903ec16efa067320906febb4a56fabd4bb8ddec94e4cec4f4792c9ed5"
+    },
+    {
+      "path": "docs/archive/demo-assets/trousers.png",
+      "bytes": 1582809,
+      "sha256": "ed5361558b4e5f8815141cc9cae3e120f0c7c0e4180177824de96b25ca03ed00"
+    },
+    {
+      "path": "docs/archive/DOCKER-CLEANUP.md",
+      "bytes": 2784,
+      "sha256": "42f8be5f6f686f28dcac466e584f736a73c4ec4cc37a9b71089a7e6d534b0594"
+    },
+    {
+      "path": "docs/archive/preservation-manifest.json",
+      "bytes": 3380,
+      "sha256": "6db63456bce53d2537fe40e0efa84cc2c2516174b62b442e68a0758e5921bb4f"
+    },
+    {
+      "path": "docs/archive/RESTORE.md",
+      "bytes": 7218,
+      "sha256": "615dac2a661d49541d57336b39239ecd69f003ecb718bdee7e2038c9920a2bd4"
+    },
+    {
+      "path": "docs/archive/verification.json",
+      "bytes": 6630,
+      "sha256": "ed4c73013eaa255a0f76e7ff8300e588f2703cac4c76ec1a7f5b5c567b2303eb"
+    },
+    {
+      "path": "docs/render-candle-demo-seed.md",
+      "bytes": 15070,
+      "sha256": "71f5fe57a58108455d8e58cafbaf28f99c5cefd82ca2a22c948418c981f4cf36"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5754,
+      "sha256": "025f6c7c4813b393c932c0c0acc5a5179a73d1a298b4864fc957e1794cfc18b8"
+    },
+    {
+      "path": "scripts/archive/verify_archive.py",
+      "bytes": 1923,
+      "sha256": "0b50cd0d2160b114eaa51078af7d3ff4c95fb3643a1896b9ca489994093a26d7"
+    },
+    {
+      "path": "scripts/demo/Initialize-ArchiveDemoEnvironment.ps1",
+      "bytes": 3523,
+      "sha256": "419b6932f56b6dacd46d181a64457028a873b4ebfcf786350d101435215e4670"
+    },
+    {
+      "path": "scripts/demo/Invoke-ArchivedDemoTool.ps1",
+      "bytes": 1811,
+      "sha256": "ca124d35c46ac2d352671513f709113c2e59f2a97702f145a541be825a45b7b9"
+    },
+    {
+      "path": "scripts/demo/Invoke-CandleDemoSeed.ps1",
+      "bytes": 3042,
+      "sha256": "0360236c9dc4913a9ac4ff076a221249b928bc37eb3bf3d8ad55abeac948c249"
+    },
+    {
+      "path": "src/test/java/renderseed/ArchiveDemoRestoreIT.java",
+      "bytes": 4186,
+      "sha256": "5739d42a910a1fe32f23d58146a8e2ef404d1ba83190fd6103a1d0f093aca297"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeed.java",
+      "bytes": 20399,
+      "sha256": "6deb072a2ecb47e9c952158db0d18d06596c9522a166e20b77dd077033621280"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeedIT.java",
+      "bytes": 12631,
+      "sha256": "eaaab5076641c4b55415c58e9f22250f8343472a1a8d8435ad387ec9207d0abe"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeedTest.java",
+      "bytes": 4407,
+      "sha256": "e55d8c0cd060d5065d9b37ccf14fff90124c771868b465951f3ce7fae46de4a1"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoCatalogExpansion.java",
+      "bytes": 16206,
+      "sha256": "3a8eed5650d00d3e7f1e59d4cd0df2b8fde0adb7029e3e68248c130e0240786d"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShipperAccount.java",
+      "bytes": 8851,
+      "sha256": "cd6870554abbe91b403b66e9fbe2586292f44959e515b0ebfdb1199e0bae4e8f"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShipperAccountIT.java",
+      "bytes": 7837,
+      "sha256": "3caefb31c8e188a88d9c2d3cd3ca0c7fa0ff2b0c3daa875d54952f6d7540dc9c"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShopOwnerAccounts.java",
+      "bytes": 8824,
+      "sha256": "cafff679a3cc6dc5d59fc17bbcb700c44076ec85c5eb54ff48f82f7109e1d34b"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShopOwnerAccountsIT.java",
+      "bytes": 7665,
+      "sha256": "48e26e32a35ffd80adc3a765d0eb568f77aa54b311a3c04ca59c60e2717b2211"
+    }
+  ]
+}
