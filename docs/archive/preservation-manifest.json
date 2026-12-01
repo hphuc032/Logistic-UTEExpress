@@ -1,0 +1,84 @@
+{
+  "originalSeedWorktree": "codex/render-candle-demo-seed at db782c4 plus preserved uncommitted helpers",
+  "sourceRender": "00f631cd7c0c2507186719b78d5bb18ef534f3d6",
+  "sourceDevelop": "5ab101784c3e844754807f6afc7a9c879159fc35",
+  "scope": "Preserved operator/test source and authorized fictional demo assets; no database rows, credentials or runtime configuration",
+  "files": [
+    {
+      "path": "docs/render-candle-demo-seed.md",
+      "sha256": "71f5fe57a58108455d8e58cafbaf28f99c5cefd82ca2a22c948418c981f4cf36"
+    },
+    {
+      "path": "scripts/demo/Invoke-CandleDemoSeed.ps1",
+      "sha256": "0360236c9dc4913a9ac4ff076a221249b928bc37eb3bf3d8ad55abeac948c249"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeed.java",
+      "sha256": "6deb072a2ecb47e9c952158db0d18d06596c9522a166e20b77dd077033621280"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeedIT.java",
+      "sha256": "eaaab5076641c4b55415c58e9f22250f8343472a1a8d8435ad387ec9207d0abe"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeedTest.java",
+      "sha256": "e55d8c0cd060d5065d9b37ccf14fff90124c771868b465951f3ce7fae46de4a1"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoCatalogExpansion.java",
+      "sha256": "3a8eed5650d00d3e7f1e59d4cd0df2b8fde0adb7029e3e68248c130e0240786d"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShipperAccount.java",
+      "sha256": "cd6870554abbe91b403b66e9fbe2586292f44959e515b0ebfdb1199e0bae4e8f"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShipperAccountIT.java",
+      "sha256": "3caefb31c8e188a88d9c2d3cd3ca0c7fa0ff2b0c3daa875d54952f6d7540dc9c"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShopOwnerAccounts.java",
+      "sha256": "cafff679a3cc6dc5d59fc17bbcb700c44076ec85c5eb54ff48f82f7109e1d34b"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShopOwnerAccountsIT.java",
+      "sha256": "48e26e32a35ffd80adc3a765d0eb568f77aa54b311a3c04ca59c60e2717b2211"
+    },
+    {
+      "path": "docs/archive/demo-assets/candle-lavender.jpg",
+      "sha256": "43dd0c36af11711fcfd46a17f2508b667e2c3601f5ef1dc3d4a57a6e9caadb4b"
+    },
+    {
+      "path": "docs/archive/demo-assets/candle-lemongrass.jpg",
+      "sha256": "273ee1a940d6e0a9a9c57513aca1fb476417ab903d8be3579297d394bb75ed1d"
+    },
+    {
+      "path": "docs/archive/demo-assets/candle-vanilla.jpg",
+      "sha256": "99e304193914b8cb8cb0b8d0c50b84b7ed31f862f20774d13a31644e8a9c4620"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-creative.png",
+      "sha256": "e3acc75fba523b601d801c7bb726f48168e72cf06bbccf7bab63d91af133f208"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-study.png",
+      "sha256": "1766ec69a1447da15b631951cb0ffb82cd8268cf766e889a4b5cc33d2d404a80"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-work.png",
+      "sha256": "677216430d587e2dc7fa0d9bae3a379a27294d35b156cc7e13bdfd7820eb4a7f"
+    },
+    {
+      "path": "docs/archive/demo-assets/overshirt.png",
+      "sha256": "3c7205d19ad05fc98c571421c696ddecd64a30abd4532af471dfc31b488e1249"
+    },
+    {
+      "path": "docs/archive/demo-assets/shirt.png",
+      "sha256": "7473713903ec16efa067320906febb4a56fabd4bb8ddec94e4cec4f4792c9ed5"
+    },
+    {
+      "path": "docs/archive/demo-assets/trousers.png",
+      "sha256": "ed5361558b4e5f8815141cc9cae3e120f0c7c0e4180177824de96b25ca03ed00"
+    }
+  ]
+}

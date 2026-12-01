@@ -1,0 +1,168 @@
+{
+  "observedUtc": "2026-12-01T06:12:24.402669+00:00",
+  "sourceBaselineMerge": "ca36b65cbbb01207b1819fff4d662cd598547543",
+  "sourceBoundary": "Baseline merge plus archived helper/test files hashed below; publication SHA recorded on PR/tag after commit. No production source edits after baseline merge.",
+  "java": 21,
+  "cleanTest": {
+    "command": "mvnw.cmd clean test",
+    "tests": 734,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "rawLogSha256": "cf7b415c859ea839fe4a50dca9a3cc0d0ba240c30fb249a03d0bbaad88b66a1f"
+  },
+  "node": {
+    "command": "node --test src/test/js/app.test.cjs src/test/js/notifications.test.cjs src/test/js/buyer-cancellation.test.cjs src/test/js/shipment-assignment.test.cjs",
+    "tests": 48,
+    "pass": 48,
+    "failures": 0,
+    "rawLogSha256": "f51b96d0af3d27972947a7502e609b0badb818343f73f15d284061f27bd6d440"
+  },
+  "targetedPostgres": {
+    "command": "mvnw.cmd -Ppostgres-it -Dtest=CandleDemoSeedTest,ArchitectureTest,VnpayGatewayTest -Dit.test=CandleDemoSeedIT,DemoShopOwnerAccountsIT,DemoShipperAccountIT,ArchiveDemoRestoreIT,VnpayPaymentIT -Duteexpress.storage.root=<isolated-workspace-path> verify",
+    "status": "PASS",
+    "tests": 42,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "suites": [
+      {
+        "suite": "com.uteexpress.payment.VnpayPaymentIT",
+        "tests": 24,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "rawReportSha256": "0cbf26392a493380d41faa9782583ac246becd91ae0ec49b18dac5b0e9b7f809"
+      },
+      {
+        "suite": "renderseed.ArchiveDemoRestoreIT",
+        "tests": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "rawReportSha256": "c6aa2b495dddf47c142e7a99f9a234c9e57ea7e97156a701151f5cf6bc7b2626"
+      },
+      {
+        "suite": "renderseed.CandleDemoSeedIT",
+        "tests": 8,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "rawReportSha256": "6ef93e239ef1446be58c1ea4b89d2ac09732d28e99c95fffb64829fd3b63c710"
+      },
+      {
+        "suite": "renderseed.DemoShipperAccountIT",
+        "tests": 5,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "rawReportSha256": "cb1df81f453e3d71d041cfa0be6a438bce592323fdcfe3495f1c38c3e8f04a9d"
+      },
+      {
+        "suite": "renderseed.DemoShopOwnerAccountsIT",
+        "tests": 4,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "rawReportSha256": "00f3776ba1ad059e4bdcaabc485824ac6ab87ba45fa91cedf7a6e76c3b87dca7"
+      }
+    ],
+    "fullProjectPostgresSuite": false
+  },
+  "package": "PASS as lifecycle phase of targeted verify",
+  "jarSha256": "504174fbc5eeef9717a57eb42366d3a31ee2a807bd3db58de8833d6a11b3fc1e",
+  "operatorClassesInProductionJar": false,
+  "demoReconstruction": "PASS — 3approved shops/9products/9stored images, rerun without duplicates,0orders/payments/refunds in disposable PostgreSQL17.6",
+  "privateCredentialsInArchive": false,
+  "rawDatabaseDumpPublished": false,
+  "freshRenderBackup": "NOT RUN — no live database credentials requested or used",
+  "historicalPrivateBackup": "Export20261030 preserved separately; not latest Render state",
+  "manualBrowserReplay": "NOT RUN in this archive task",
+  "releaseAcceptance": "NOT CLAIMED; archival snapshot only",
+  "files": [
+    {
+      "path": "docs/archive/demo-assets/candle-lavender.jpg",
+      "sha256": "43dd0c36af11711fcfd46a17f2508b667e2c3601f5ef1dc3d4a57a6e9caadb4b"
+    },
+    {
+      "path": "docs/archive/demo-assets/candle-lemongrass.jpg",
+      "sha256": "273ee1a940d6e0a9a9c57513aca1fb476417ab903d8be3579297d394bb75ed1d"
+    },
+    {
+      "path": "docs/archive/demo-assets/candle-vanilla.jpg",
+      "sha256": "99e304193914b8cb8cb0b8d0c50b84b7ed31f862f20774d13a31644e8a9c4620"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-creative.png",
+      "sha256": "e3acc75fba523b601d801c7bb726f48168e72cf06bbccf7bab63d91af133f208"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-study.png",
+      "sha256": "1766ec69a1447da15b631951cb0ffb82cd8268cf766e889a4b5cc33d2d404a80"
+    },
+    {
+      "path": "docs/archive/demo-assets/laptop-work.png",
+      "sha256": "677216430d587e2dc7fa0d9bae3a379a27294d35b156cc7e13bdfd7820eb4a7f"
+    },
+    {
+      "path": "docs/archive/demo-assets/overshirt.png",
+      "sha256": "3c7205d19ad05fc98c571421c696ddecd64a30abd4532af471dfc31b488e1249"
+    },
+    {
+      "path": "docs/archive/demo-assets/shirt.png",
+      "sha256": "7473713903ec16efa067320906febb4a56fabd4bb8ddec94e4cec4f4792c9ed5"
+    },
+    {
+      "path": "docs/archive/demo-assets/trousers.png",
+      "sha256": "ed5361558b4e5f8815141cc9cae3e120f0c7c0e4180177824de96b25ca03ed00"
+    },
+    {
+      "path": "scripts/demo/Initialize-ArchiveDemoEnvironment.ps1",
+      "sha256": "419b6932f56b6dacd46d181a64457028a873b4ebfcf786350d101435215e4670"
+    },
+    {
+      "path": "scripts/demo/Invoke-ArchivedDemoTool.ps1",
+      "sha256": "ca124d35c46ac2d352671513f709113c2e59f2a97702f145a541be825a45b7b9"
+    },
+    {
+      "path": "scripts/demo/Invoke-CandleDemoSeed.ps1",
+      "sha256": "0360236c9dc4913a9ac4ff076a221249b928bc37eb3bf3d8ad55abeac948c249"
+    },
+    {
+      "path": "src/test/java/renderseed/ArchiveDemoRestoreIT.java",
+      "sha256": "5739d42a910a1fe32f23d58146a8e2ef404d1ba83190fd6103a1d0f093aca297"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeed.java",
+      "sha256": "6deb072a2ecb47e9c952158db0d18d06596c9522a166e20b77dd077033621280"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeedIT.java",
+      "sha256": "eaaab5076641c4b55415c58e9f22250f8343472a1a8d8435ad387ec9207d0abe"
+    },
+    {
+      "path": "src/test/java/renderseed/CandleDemoSeedTest.java",
+      "sha256": "e55d8c0cd060d5065d9b37ccf14fff90124c771868b465951f3ce7fae46de4a1"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoCatalogExpansion.java",
+      "sha256": "3a8eed5650d00d3e7f1e59d4cd0df2b8fde0adb7029e3e68248c130e0240786d"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShipperAccount.java",
+      "sha256": "cd6870554abbe91b403b66e9fbe2586292f44959e515b0ebfdb1199e0bae4e8f"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShipperAccountIT.java",
+      "sha256": "3caefb31c8e188a88d9c2d3cd3ca0c7fa0ff2b0c3daa875d54952f6d7540dc9c"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShopOwnerAccounts.java",
+      "sha256": "cafff679a3cc6dc5d59fc17bbcb700c44076ec85c5eb54ff48f82f7109e1d34b"
+    },
+    {
+      "path": "src/test/java/renderseed/DemoShopOwnerAccountsIT.java",
+      "sha256": "48e26e32a35ffd80adc3a765d0eb568f77aa54b311a3c04ca59c60e2717b2211"
+    }
+  ]
+}

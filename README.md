@@ -1,5 +1,12 @@
 # UTEExpress
 
+## Bản lưu sau báo cáo
+
+Branch `codex/archive-project-20261201` gom source Render/PAY03, tài liệu accepted develop,
+operator demo và9ảnh gốc để khôi phục về sau. Xem [hướng dẫn restore](docs/archive/RESTORE.md),
+[kết quả verification](docs/archive/verification.json) và [hướng dẫn dọn Docker](docs/archive/DOCKER-CLEANUP.md).
+Đây là archival snapshot, không thay thế nghiệm thu production hoặc private SQL/uploads backup.
+
 Spring Boot modular monolith for UTEExpress. The shared foundation integrates
 ARCH-01, QA-00, SEC-01 and DB-01. UI-01 adds the first reusable Thymeleaf and
 Bootstrap layout without implementing feature-specific business screens.
@@ -54,6 +61,9 @@ Do not set `ddl-auto=update/create` or enable Flyway clean/baseline-on-migrate.
   belongs to AUTH-02.
 
 ## Checks
+
+PAY-03 VNPAY Sandbox setup, Render callbacks and demo steps:
+[PAY-03 Sandbox guide](docs/PAY-03-vnpay-sandbox.md).
 
 ```powershell
 .\mvnw.cmd test
